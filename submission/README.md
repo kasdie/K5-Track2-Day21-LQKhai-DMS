@@ -1,6 +1,6 @@
 # Day 21 · DMS — bài nộp nhóm g03
 
-Nhóm: LQKhai · gói đề `day21-g03` (3 clip tổng hợp c1–c3, 12 ảnh landmark gồm 3 ảnh LaPa).
+Nhóm: LQKhai · lớp L2B · gói đề `day21-g03` (3 clip tổng hợp c1–c3, 12 ảnh landmark gồm 3 ảnh LaPa).
 
 ## Phiên bản
 
