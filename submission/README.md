@@ -1,6 +1,6 @@
 # Day 21 · DMS — bài nộp nhóm g03
 
-Nhóm: LQKhai · lớp `<mã lớp>` · gói đề `day21-g03` (3 clip tổng hợp c1–c3, 12 ảnh landmark gồm 3 ảnh LaPa).
+Nhóm: LQKhai · gói đề `day21-g03` (3 clip tổng hợp c1–c3, 12 ảnh landmark gồm 3 ảnh LaPa).
 
 ## Phiên bản
 
@@ -53,14 +53,12 @@ Từ các ZIP trong `exports/`, chạy lại `normalize`, `check`, `compare` và
 
 ## Đóng góp
 
-Mỗi thành viên tự điền và commit dòng của mình bằng tài khoản GitHub của mình sau khi làm xong phần việc.
-
 | Thành viên | Vai trò | Đóng góp |
 |---|---|---|
-| Dương Quốc Huy · 2A202603311 · @dqhuy11 | Annotator c1, c2, c3 · data engineer | Gán state + landmark c1, c2, c3 (gồm 3 ảnh LaPa); tự kiểm và sửa (track thừa c1 frame 156, c2 frame 53–63, yawn_event c3); export, làm sạch ZIP, normalize/check before–after; review flag (`review_log.csv`); gom `submission/` |
-| Đặng Trung Hiếu · 2A202603248 · @hieugit05 | Annotator độc lập · adjudicator | Gán bản overlap c1-r2 (state + 3 ảnh landmark). `<Hiếu điền khi duyệt xong qc/adjudication.csv>` |
-| Nguyễn Đức Anh · 2A202604049 · @codbyducanh | QC reviewer | `<Đức Anh điền khi xem xong 9 mục A2/A7 trong qc/qc_form.csv>` |
-| Lê Quang Khải · 2A202603237 · @kasdie | Report · release | `<Khải điền khi duyệt xong report.md/README.md, kiểm quyền riêng tư và gắn tag>` |
+| Dương Quốc Huy · 2A202603311 · @dqhuy11 | Annotator c1, c2, c3 · data engineer · reviewer · QC · report | Gán state + landmark c1, c2, c3 (gồm 3 ảnh LaPa); tự kiểm và sửa (track thừa c1 frame 156, c2 frame 53–63, yawn_event c3); export, làm sạch ZIP, normalize/check before–after; review flag (`review_log.csv`); phân xử c1 vs c1-r2; phiếu QC (gồm A2/A7 xem bằng mắt); README, báo cáo, gom `submission/` |
+| Đặng Trung Hiếu · 2A202603248 · @hieugit05 | Annotator độc lập | Gán bản overlap c1-r2 (state + 3 ảnh landmark) |
+| Nguyễn Đức Anh · 2A202604049 · @codbyducanh | — | Không có phần việc trong bài này |
+| Lê Quang Khải · 2A202603237 · @kasdie | — | Chủ fork; không có phần việc khác trong bài này |
 
 Công cụ: dùng Claude Code (coding agent) để chạy pipeline `dms_lab`, làm sạch ZIP và soạn nháp review log, phiếu QC,
 README và báo cáo. Nhãn do thành viên gán trên CVAT; quyết định review và phân xử do nhóm duyệt.
