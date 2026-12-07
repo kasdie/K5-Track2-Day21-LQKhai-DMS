@@ -1,0 +1,55 @@
+layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
+A,A1,g03-c1,,pass,,"check after: 0 SCHEMA_ENUM / EYE_AGGREGATE_MISMATCH / MISSING_FIELD; 1 track face_state, 480/480 frame",A,2026-12-07,1cd8a9d3deb2
+A,A2,g03-c1,,,,,,,1cd8a9d3deb2
+A,A3,g03-c1,,n/a,,clip fatigue: không có kính/khẩu trang,A,2026-12-07,1cd8a9d3deb2
+A,A4,g03-c1,,pass,,"modality=synthetic_rgb trong clips.csv, không ghi là NIR",A,2026-12-07,1cd8a9d3deb2
+A,A5,g03-c1,,pass,,188-193 eye=unknown + asymmetric; 466-479 partial_event; can_review=true đúng các đoạn đó; 0 UNKNOWN_NO_REASON/REVIEW_FLAG,A,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c1,,pass,,"check after: 0 BAD_GROUP / MISSING_POINT_ID / DUPLICATE_POINT_ID; 3 ảnh x 50 điểm, face box + 7 skeleton cùng group",A,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c1,,,,,,,1cd8a9d3deb2
+A,A8,g03-c1,,pass,,"driver_id=drv-g03, face_uid=<clip>-drv; 0 MISSING_DRIVER/MULTIPLE_DRIVER/NO_PERMISSION; permission_ref trong clips.csv",A,2026-12-07,1cd8a9d3deb2
+B,B1,g03-c1,,pass,,check after: 0 EVENT_RANGE; mọi event trong 0-479,A,2026-12-07,1cd8a9d3deb2
+B,B2,g03-c1,,pass,EVENT_DURATION-e86fe7f212,eyes_closed 18-33 = 16 frame (confirmed); 466-479 = 14 frame chạm biên -> pending,A,2026-12-07,1cd8a9d3deb2
+B,B3,g03-c1,,pass,,"true tại 18, false tại 34; true tại 466 tới frame cuối 479",A,2026-12-07,1cd8a9d3deb2
+B,B4,g03-c1,,pass,,0 EVENT_STATE_CONFLICT; không sót/thừa event so với state,A,2026-12-07,1cd8a9d3deb2
+B,B5,g03-c1,,pass,,"check after: 0 EVENT_OVERLAP; nhãn đã Save, export after đọc lại đủ 480 frame",A,2026-12-07,1cd8a9d3deb2
+B,B6,g03-c1,,pass,EVENT_DURATION-e86fe7f212,"466-479 chạm biên cuối: true + partial_event -> pending, không tính positive (review_log: false_positive)",A,2026-12-07,1cd8a9d3deb2
+B,B7,g03-c1,,pass,,"events.csv sinh lại từ exports/after bằng normalize; guideline dms-lab-v1.1, dms_lab 1.1.0",A,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c1r,,pass,,"50 điểm, 7 cụm + face box cùng group 4",A,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c1r,,,,,,,1cd8a9d3deb2
+A,A8,g03-c1r,,pass,,"mặt tâm ~(740,800) theo README_day21-g03; face_uid=g03-c1r-drv; LaPa, permission_ref trong clips.csv",A,2026-12-07,1cd8a9d3deb2
+A,A1,g03-c2,,pass,,"check after: 0 SCHEMA_ENUM / EYE_AGGREGATE_MISMATCH / MISSING_FIELD; 1 track face_state, 480/480 frame",A,2026-12-07,1cd8a9d3deb2
+A,A2,g03-c2,,,,,,,1cd8a9d3deb2
+A,A3,g03-c2,,pass,,"53-63 mặt bị che: eye/mouth=occluded, head/gaze=unknown + review_reason (đã sửa sau review: trước đó gaze=side mâu thuẫn)",A,2026-12-07,1cd8a9d3deb2
+A,A4,g03-c2,,pass,,"modality=simulated_gray trong clips.csv, không ghi là NIR",A,2026-12-07,1cd8a9d3deb2
+A,A5,g03-c2,,pass,,53-63 review_reason + can_review=true; 0 UNKNOWN_NO_REASON/REVIEW_FLAG,A,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c2,,pass,,"check after: 0 BAD_GROUP / MISSING_POINT_ID / DUPLICATE_POINT_ID; 3 ảnh x 50 điểm, face box + 7 skeleton cùng group",A,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c2,,,,,,,1cd8a9d3deb2
+A,A8,g03-c2,,pass,,"driver_id=drv-g03, face_uid=<clip>-drv; 0 MISSING_DRIVER/MULTIPLE_DRIVER/NO_PERMISSION; permission_ref trong clips.csv",A,2026-12-07,1cd8a9d3deb2
+B,B1,g03-c2,,pass,,check after: 0 EVENT_RANGE; mọi event trong 0-479,A,2026-12-07,1cd8a9d3deb2
+B,B2,g03-c2,,pass,,phone 99-128 = 30 frame (confirmed); chớp mắt 352-356 = 5 frame -> event false,A,2026-12-07,1cd8a9d3deb2
+B,B3,g03-c2,,pass,,"phone_event true tại 99, false tại 129",A,2026-12-07,1cd8a9d3deb2
+B,B4,g03-c2,,pass,,"0 EVENT_STATE_CONFLICT; cúi nhìn đùi 206-230 gaze=other, không gán phone",A,2026-12-07,1cd8a9d3deb2
+B,B5,g03-c2,,pass,,"check after: 0 EVENT_OVERLAP; nhãn đã Save, export after đọc lại đủ 480 frame",A,2026-12-07,1cd8a9d3deb2
+B,B6,g03-c2,,pass,,53-63 unknown kèm lý do; không có event chạm biên,A,2026-12-07,1cd8a9d3deb2
+B,B7,g03-c2,,pass,,"events.csv sinh lại từ exports/after bằng normalize; guideline dms-lab-v1.1, dms_lab 1.1.0",A,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c2r,,pass,VISIBILITY_MIN-45d258704e;VISIBILITY_MIN-f8e34d69b5,"50 điểm; lông mày occluded (gọng kính râm, ước lượng được), mắt outside (sunglasses); VISIBILITY_MIN -> false_positive",A,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c2r,,,,,,,1cd8a9d3deb2
+A,A8,g03-c2r,,pass,,"mặt tâm ~(370,442) theo README_day21-g03; face_uid=g03-c2r-drv",A,2026-12-07,1cd8a9d3deb2
+A,A1,g03-c3,,pass,,"check after: 0 SCHEMA_ENUM / EYE_AGGREGATE_MISMATCH / MISSING_FIELD; 1 track face_state, 480/480 frame",A,2026-12-07,1cd8a9d3deb2
+A,A2,g03-c3,,,,,,,1cd8a9d3deb2
+A,A3,g03-c3,,pass,,"tay/kính râm/khẩu trang -> occluded + review_reason=occlusion; event unknown khi bị che (228-254, 296-329, 360-394), không nối qua",A,2026-12-07,1cd8a9d3deb2
+A,A4,g03-c3,,pass,,"modality=synthetic_rgb trong clips.csv, không ghi là NIR",A,2026-12-07,1cd8a9d3deb2
+A,A5,g03-c3,,pass,,"21-29 blur, các đoạn che occlusion, 472-479 partial_event; can_review=true đúng các đoạn đó",A,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c3,,pass,,"check after: 0 BAD_GROUP / MISSING_POINT_ID / DUPLICATE_POINT_ID; 3 ảnh x 50 điểm, face box + 7 skeleton cùng group",A,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c3,,,,,,,1cd8a9d3deb2
+A,A8,g03-c3,,pass,,"driver_id=drv-g03, face_uid=<clip>-drv; 0 MISSING_DRIVER/MULTIPLE_DRIVER/NO_PERMISSION; permission_ref trong clips.csv",A,2026-12-07,1cd8a9d3deb2
+B,B1,g03-c3,,pass,,check after: 0 EVENT_RANGE; mọi event trong 0-479,A,2026-12-07,1cd8a9d3deb2
+B,B2,g03-c3,,pass,EVENT_DURATION-bdbab9a9af,yawn 55-84 = 30 frame (confirmed); closed 125-139 = 15 frame -> false; 472-479 = 8 frame chạm biên -> pending,A,2026-12-07,1cd8a9d3deb2
+B,B3,g03-c3,,pass,,"yawn_event true tại 55, false tại 85",A,2026-12-07,1cd8a9d3deb2
+B,B4,g03-c3,,pass,EVENT_STATE_CONFLICT-31a93815ea,lần 1 sót yawn 55-84 (EVENT_STATE_CONFLICT) -> đã sửa; after: 0 EVENT_STATE_CONFLICT,A,2026-12-07,1cd8a9d3deb2
+B,B5,g03-c3,,pass,,"check after: 0 EVENT_OVERLAP; nhãn đã Save, export after đọc lại đủ 480 frame",A,2026-12-07,1cd8a9d3deb2
+B,B6,g03-c3,,pass,EVENT_DURATION-bdbab9a9af,472-479 partial_event -> pending; event unknown trong các đoạn bị che,A,2026-12-07,1cd8a9d3deb2
+B,B7,g03-c3,,pass,,"events.csv sinh lại từ exports/after bằng normalize; guideline dms-lab-v1.1, dms_lab 1.1.0",A,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c3r,,pass,,"50 điểm visible, 7 cụm + face box cùng group",A,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c3r,,,,,,,1cd8a9d3deb2
+A,A8,g03-c3r,,pass,,"mặt tâm ~(296,393) theo README_day21-g03; face_uid=g03-c3r-drv",A,2026-12-07,1cd8a9d3deb2

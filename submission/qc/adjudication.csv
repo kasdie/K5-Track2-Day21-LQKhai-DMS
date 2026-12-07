@@ -1,0 +1,7 @@
+id,clip_id,frames,field,c1_value,r2_value,decision,winner,evidence
+ADJ1,g03-c1,17-34,eyes_closed_event,true 18-33 (16 frame),true 17-34 (18 frame),Event phải trùng đúng đoạn eye=closed liên tục (guideline 4.2); frame 17 và 34 là half,c1,"eye=closed 18-33 ở cả hai bản; r2 bị EVENT_STATE_CONFLICT tại 17, 34"
+ADJ2,g03-c1,70-87,eyes_closed_event,false,true 70-87 (18 frame),eye=closed chỉ 71-85 = 15 frame < 16 → event false (15 frame = 0.5 s chưa đủ),c1,"eye=closed 71-85 ở cả hai bản; r2 bị EVENT_STATE_CONFLICT tại 70, 86-87"
+ADJ3,g03-c1,126-154,yawn_event,false,true 126-154,mouth=yawn 126-154 = 29 frame < 30 → event false,c1,"mouth=yawn 126-154 ở cả hai bản; r2 bị EVENT_DURATION 29/30 s"
+ADJ4,g03-c1,466-479,eyes_closed_event,true + partial_event,unknown,Đoạn chạm biên clip vẫn đặt true + review_reason=partial_event (guideline 4.2); mắt quan sát được nên không phải unknown,c1,"r2 bị EVENT_UNKNOWN (eye observable)"
+ADJ5,g03-c1,188-193,eye_left/eye_right,left=closed right=open,left=open right=closed,Trái/phải theo ảnh: mắt bên trái ảnh đang nhắm,c1,"landmark ảnh g03-c1_f00191.png của cả hai người: khe mí mattrai (trái ảnh) 0.0 px (c1) / 2.5 px (r2), matphai 15.7 / 9.3 px"
+ADJ6,g03-c1,18-33; 71-85; 238-240; 466-479,gaze,road,unknown (review_reason=none),"Guideline không quy định gaze khi nhắm mắt; nhóm giữ quy ước road khi đầu nhìn thẳng (áp dụng thống nhất c1, c2, c3). unknown của r2 thiếu review_reason",c1,"r2 bị UNKNOWN_NO_REASON 3 đoạn; ghi là ca khó trong report.md"

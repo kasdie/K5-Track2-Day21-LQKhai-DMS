@@ -1,0 +1,8 @@
+# Lần 1 (exports/before). Lỗi đã xác nhận qua review, đếm từ diff work/before vs work/after.
+layers:
+  - {name: A_state_frames, sample_n: 1440, confirmed_errors: 11}    # g03-c2 frame 53-63: head/gaze mâu thuẫn, eye/mouth phải là occluded
+  - {name: A_landmark_points, sample_n: 600, confirmed_errors: 10}  # g03-c2r lông mày: visibility_reason glasses -> sunglasses
+  - {name: B_events, sample_n: 5, confirmed_errors: 1, critical_unresolved: 0}  # g03-c3 yawn 55-84 bị sót
+permission_ok: true
+reference_ok: true        # đã phân xử bất đồng c1 vs c1-r2 (qc/adjudication.csv)
+review_complete: true
